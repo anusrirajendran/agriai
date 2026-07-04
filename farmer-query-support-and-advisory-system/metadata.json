@@ -1,0 +1,6 @@
+{
+  "name": "Farmer Query Support and Advisory System",
+  "description": "An AI-powered agricultural support and advisory system for farmers to query about crops, pests, soil, weather, and government schemes in multiple Indian languages.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
